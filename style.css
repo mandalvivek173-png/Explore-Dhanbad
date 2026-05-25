@@ -1,0 +1,369 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body{
+    background: #f5f5f5;
+}
+
+/* Navbar */
+
+.navbar{
+    background: #1B4332;
+    padding: 15px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2{
+    color: white;
+}
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li{
+    margin-left: 20px;
+}
+
+.navbar ul li a{
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero Section */
+
+.hero{
+    height: 100vh;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("Dhanbad.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.hero-content h1{
+    font-size: 70px;
+    color: white;
+
+    animation: color 4s infinite;
+}
+
+.hero-content p{
+    color: white;
+    font-size: 30px;
+
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.hero-content a{
+    background: green;
+    color: white;
+
+    padding: 12px 30px;
+
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Text Color Animation */
+
+@keyframes color{
+
+    0%{
+        color: white;
+    }
+
+    25%{
+        color: yellow;
+    }
+
+    50%{
+        color: aqua;
+    }
+
+    75%{
+        color: pink;
+    }
+
+    100%{
+        color: white;
+    }
+}
+
+/* About Top */
+
+.about-top{
+    text-align: center;
+    padding: 50px;
+}
+
+.about-top h1{
+    font-size: 45px;
+    color: #1B4332;
+}
+
+.about-top p{
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* About Box */
+
+.about-box{
+    width: 80%;
+
+    margin: 40px auto;
+
+    background: white;
+
+    display: flex;
+    align-items: center;
+
+    padding: 20px;
+
+    border-radius: 10px;
+}
+
+.about-box img{
+    width: 300px;
+    height: 200px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+.about-text{
+    padding-left: 30px;
+}
+
+.about-text h2{
+    color: #1B4332;
+    margin-bottom: 15px;
+}
+
+.about-text p{
+    font-size: 18px;
+}
+
+/* Mobile */
+
+@media(max-width: 768px){
+
+    .about-box{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text{
+        padding-left: 0;
+        padding-top: 20px;
+    }
+
+    .about-box img{
+        width: 100%;
+    }
+}
+/* Contact Top */
+
+.contact-top{
+    text-align: center;
+    padding: 40px;
+}
+
+.contact-top h1{
+    font-size: 45px;
+    color: #1B4332;
+}
+
+.contact-top p{
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+/* Contact Container */
+
+.contact-container{
+    width: 85%;
+
+    margin: auto;
+
+    display: flex;
+    gap: 30px;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+}
+
+/* Form */
+
+.contact-form{
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    width: 400px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+
+    padding: 12px;
+
+    margin-top: 15px;
+
+    border: 1px solid gray;
+}
+
+.contact-form button{
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    background: #1B4332;
+    color: white;
+
+    border: none;
+
+    cursor: pointer;
+}
+
+.contact-form button:hover{
+    background: green;
+}
+
+/* Map */
+
+.map{
+    width: 500px;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+/* Contact Info */
+
+.contact-info{
+    width: 85%;
+
+    margin: 50px auto;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.info-box{
+    background: white;
+
+    width: 250px;
+
+    text-align: center;
+
+    padding: 25px;
+
+    border-radius: 10px;
+}
+
+.info-box h2{
+    margin-bottom: 15px;
+
+    color: #1B4332;
+}
+
+/* Mobile */
+
+@media(max-width: 768px){
+
+    .contact-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .map{
+        width: 100%;
+    }
+
+    .contact-form{
+        width: 100%;
+    }
+}
+/* Explore Page */
+
+.places{
+    padding: 50px;
+    text-align: center;
+}
+
+.places h1{
+    margin-bottom: 40px;
+}
+
+.card-box{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 300px;
+    background: white;
+
+    padding-bottom: 20px;
+
+    border-radius: 10px;
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+
+    object-fit: cover;
+
+    border-radius: 10px 10px 0 0;
+}
+
+.card h2{
+    margin-top: 15px;
+}
+
+.card p{
+    margin-top: 10px;
+    padding: 0 10px;
+}
+.map img{
+    width: 100%;
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
